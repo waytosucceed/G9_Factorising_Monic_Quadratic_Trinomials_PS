@@ -1,0 +1,160 @@
+    {
+      "heading": "G9_Factorising Monic Quadratic Trinomials",
+  "topics": [
+    {
+      "heading": "Factorising Monic Quadratic Trinomials",
+      "questions": [
+  
+  {
+    "questionNo": 1,
+    "question": ["Expand the following binomial product:<br>(x + 5)(x + 7)<br>x² + ______x + ______"],
+    "input": ["", ""],
+    "answer": ["12", "35"]
+  },
+  {
+    "questionNo": 2,
+    "question": ["What is the expanded form of (y - 2)(y + 9)?<br>"],
+    "options": ["y² - 7y - 18", "y² + 7y - 18", "y² + 11y - 18", "y² - 11y + 18"],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["Find two numbers that multiply to give 30 and add to give 13.<br>The two numbers are ______ and ______."],
+    "input": ["", ""],
+    "unorderedIndices": [0, 1],
+    "answer": ["3", "10"]
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which two numbers multiply to give -24 and add to give -5?<br>"],
+    "options": ["-12 and 2", "-8 and 3", "8 and -3", "-6 and 4"],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Factorise the quadratic expression<br>x² + 12x + 32.<br>"],
+    "options": ["(x + 4)(x + 8)", "(x + 2)(x + 16)", "(x + 6)(x + 6)", "(x - 4)(x - 8)"],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["Factorise the expression<br>m² - 11m + 24.<br>"],
+    "options": ["(m - 2)(m + 12)", "(m + 3)(m + 8)", "(m - 3)(m - 8)", "(m - 4)(m - 6)"],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": ["Which of the following is a possible positive integer value for the missing middle term 'b' so that the expression x² + bx + 20 can be factorised?<br>"],
+    "options": ["15", "12", "7", "20"],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["Factorise completely:<br>p² + 5p - 36.<br>(p + ______)(p - ______)"],
+    "input": ["", ""],
+    "answer": ["9", "4"]
+  },
+  {
+    "questionNo": 9,
+    "question": ["Find a negative integer to fill the blank so that the quadratic trinomial can be factorised using integers:<br>y² + ______y + 16"],
+    "input": [""],
+    "answer": [["-10", "-8", "-17"]]
+  },
+  {
+    "questionNo": 10,
+    "question": ["What constant number must be added to make the following expression a perfect square?<br>z² + 12z + ______"],
+    "input": [""],
+    "answer": ["36"]
+  },
+  {
+    "questionNo": 11,
+    "question": ["By completing the square, the expression x² - 8x - 3 can be rewritten. Fill in the missing constant to complete the format<br> (x - 4)² - ______."],
+    "input": [""],
+    "answer": ["19"]
+  },
+  {
+    "questionNo": 12,
+    "question": ["Factorise the quadratic expression<br>k² - 5k - 24.<br>"],
+    "options": ["(k - 8)(k + 3)", "(k + 8)(k - 3)", "(k - 6)(k - 4)", "(k - 12)(k + 2)"],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["If a quadratic trinomial y² + dy + e has a positive 'e' value and a negative 'd' value, what must be true about the signs in its factorised form (y + m)(y + n)?<br>"],
+    "options": ["Both signs are positive.", "Both signs are negative.", "One is positive and one is negative.", "The signs depend on the value of 'y'."],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["If x² + bx + 35 = (x + 5)(x + 7), what is the value of b?<br>"],
+    "options": ["12", "35", "-12", "2"],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["If y² - 11y + c = (y - 3)(y - 8), what is the value of c?<br>c = ______"],
+    "input": [""],
+    "answer": ["24"]
+  },
+  {
+    "questionNo": 16,
+    "question": ["Factorise completely:<br>4x² + 32x + 60.<br>"],
+    "options": ["(4x + 6)(x + 10)", "4(x + 3)(x + 5)", "4(x + 15)(x + 4)", "(x + 5)(4x + 12)"],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": ["Factorise completely:<br>3w² - 6w - 72.<br>______(w - ______)(w + ______)"],
+    "input": ["", "", ""],
+    "answer": ["3", "6", "4"]
+  },
+  {
+    "questionNo": 18,
+    "question": ["Decide which of the following quadratic trinomials CANNOT be factorised using integers.<br>"],
+    "options": ["x² + 5x - 6", "x² + 7x + 10", "x² + 4x - 15", "x² - 8x + 15"],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": ["Factorise the expression<br>a² - 16a + 64.<br>"],
+    "options": ["(a - 8)(a + 8)", "(a + 8)²", "(a - 8)²", "(a - 64)(a - 1)"],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": ["Factorise the following expression completely by grouping a common binomial factor:<br>5(k + 3) - k(k + 3).<br>"],
+    "options": ["(5 - k)(k + 3)", "(5k - 1)(k + 3)", "5k(k + 3)", "(k - 5)(k + 3)"],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": ["Factorise the difference of two squares completely:<br>w² - 169.<br>"],
+    "options": ["(w - 84.5)(w + 2)", "(w - 13)²", "(w - 13)(w + 13)", "w(w - 169)"],
+    "answer": 2
+  },
+  {
+    "questionNo": 22,
+    "question": ["Factorise the multi-variable quadratic expression<br>x² + 8xy + 15y².<br>"],
+    "options": ["(x + 3y)(x + 5y)", "(x + y)(x + 15y)", "(x + 3)(x + 5)", "(x - 3y)(x - 5y)"],
+    "answer": 0
+  },
+  {
+    "questionNo": 23,
+    "question": ["A carpenter has a rectangular wooden board with a length of (x + 7) cm and a width of (x + 4) cm. He cuts out a small rectangular section of area 10 cm² from the centre. Which expression represents the factorised form of the remaining area of the board?<br>"],
+    "options": ["(x + 9)(x + 2)", "(x + 28)(x - 10)", "(x + 4)(x + 3)", "(x + 12)(x + 6)"],
+    "answer": 0
+  },
+  {
+    "questionNo": 24,
+    "question": ["The area of a community garden is given by the expression A = x² + 15x + 56. If the dimensions are represented by binomials, what are the expressions for the length and width?<br>"],
+    "options": ["(x + 7) and (x + 8)", "(x + 4) and (x + 14)", "(x + 2) and (x + 28)", "(x - 7) and (x - 8)"],
+    "answer": 0
+  }
+
+
+]
+
+
+    }
+  ]
+}
